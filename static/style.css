@@ -1,0 +1,48 @@
+body{
+    background-color: #21693c;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-family: 'Helvetica', cursive, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.container{
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#giftForm label{
+    font-family: 'Helvetica', cursive, sans-serif;
+    color: white;
+    background-color: #f02929;
+    border-radius: 5px;
+}
+
+.reindeer-container{
+    position: relative;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.reindeer-container img{
+    width: 100%;
+    height: auto;
+}
+
+.animal{
+    position: relative;
+}
+
+.nose{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.nose:hover{
+    filter: brightness(1.2);
+}

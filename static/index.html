@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="style.css">  
+    <script src="./main.js" defer></script>  
+    </head>
+    <body>
+        <div class="container">
+            <h1>Rudoplh's Gift Tracker</h1>
+            <div class="reindeer-container">
+            <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rpz590Yqov1Mw-YJvcGXag.jpeg" alt="Rudolph the Red-Nosed Reindeer" class="animal">
+            <img src=""  class="nose">
+            </div>
+            <p>Tracking gifts since 2025</p>
+            <form id="giftForm">
+                <label for="name">First name: </label>
+                <input id="name" type="text" name="name" required>
+                <br>
+                <label for="gift">Gift: </label>
+                <input id="gift" type="text" name="gift" required>
+                <br>
+                <input type="submit" value="Submit!">
+            </form>
+            <div id="gifts"></div>
+        </div>
+    </body>
+</html>
